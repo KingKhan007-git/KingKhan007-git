@@ -1,17 +1,17 @@
 <div align="center">
-  <img src="./assets/hero.svg?v=1" width="100%" alt="Fardeen Khan — Java Full-Stack Developer" />
+  <img src="./assets/hero.svg?v=2" width="100%" alt="Fardeen Khan — Java Full-Stack Developer" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/about-life.svg?v=1" width="100%" alt="About Fardeen and interests" />
+  <img src="./assets/about-life.svg?v=2" width="100%" alt="About Fardeen and interests" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/stack.svg?v=1" width="100%" alt="Animated technology stack orbits" />
+  <img src="./assets/stack.svg?v=2" width="100%" alt="Animated technology stack orbits" />
 </div>
 
 ### Things I'm building
@@ -25,13 +25,13 @@
 <br />
 
 <div align="center">
-  <img src="./assets/id-dashboard.svg?v=1" width="100%" alt="Fardeen Khan developer ID card" />
+  <img src="./assets/id-dashboard.svg?v=2" width="100%" alt="Fardeen Khan developer ID card" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/connect.svg?v=1" width="100%" alt="Connect with Fardeen Khan" />
+  <img src="./assets/connect.svg?v=2" width="100%" alt="Connect with Fardeen Khan" />
 </div>
 
 <p align="center">
