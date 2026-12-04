@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg?v=2" width="100%" alt="Fardeen Khan — Java Full-Stack Developer" />
+  <img src="./assets/hero.svg?v=3" width="100%" alt="Fardeen Khan — Java Full-Stack Developer" />
 </div>
 
 <br />
@@ -25,13 +25,13 @@
 <br />
 
 <div align="center">
-  <img src="./assets/id-dashboard.svg?v=2" width="100%" alt="Fardeen Khan developer ID card" />
+  <img src="./assets/id-dashboard.svg?v=3" width="100%" alt="Fardeen Khan developer ID card" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/connect.svg?v=2" width="100%" alt="Connect with Fardeen Khan" />
+  <img src="./assets/connect.svg?v=3" width="100%" alt="Connect with Fardeen Khan" />
 </div>
 
 <p align="center">
