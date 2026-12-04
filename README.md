@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg?v=3" width="100%" alt="Fardeen Khan — Java Full-Stack Developer" />
+  <img src="./assets/hero.svg?v=4" width="100%" alt="Fardeen Khan — Java Full-Stack Developer" />
 </div>
 
 <br />
